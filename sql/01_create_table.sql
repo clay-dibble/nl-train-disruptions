@@ -1,0 +1,14 @@
+-- rdt_id ID
+-- ns_lines TEXT
+-- rdt_lines TEXT
+--rdt_lines_id ID
+--rdt_station_names TEXT
+--rdt_station_codes INTEGER
+--cause_nl TEXT
+--cause_en TEXT
+--statistical_cause_nl TEXT
+--statistical_cause_en TEXT
+--cause_group TEXT
+--start_time TIMESTAMP
+--end_time TIMESTAMP
+--duration_minutes INTEGER
